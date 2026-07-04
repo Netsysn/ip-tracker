@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+hits.json
+.venv/
+venv/
+*.egg-info/
